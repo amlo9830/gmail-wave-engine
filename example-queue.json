@@ -1,0 +1,12 @@
+[
+  {
+    "to": "owner@example-plumbing.com",
+    "subject": "question about Example Plumbing's website",
+    "body": "Hi Jordan,\n\nI noticed Example Plumbing doesn't have a website behind its Google listing. I build sites for local service businesses and would be glad to show you what one could look like.\n\nWorth a look?\n\nYourname\n\n-- \nYour Name\nFounder, Your Company\nyou@yourdomain.com · yourdomain.com\n(555) 555-5555"
+  },
+  {
+    "to": "hello@example-daycare.com",
+    "subject": "question about Example Daycare's website",
+    "body": "Hi Sam,\n\nI build websites for daycares and noticed Example Daycare doesn't have one yet. Happy to show you an example of what I'd propose.\n\nInterested?\n\nYourname\n\n-- \nYour Name\nFounder, Your Company\nyou@yourdomain.com · yourdomain.com\n(555) 555-5555"
+  }
+]

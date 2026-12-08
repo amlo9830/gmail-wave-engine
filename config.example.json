@@ -1,0 +1,26 @@
+{
+  "from_email": "you@yourdomain.com",
+  "from_name": "Your Name",
+  "from_first_name": "Yourname",
+  "sig_title": "Founder, Your Company",
+  "site": "yourdomain.com",
+  "phone": "(555) 555-5555",
+  "daily_cap": 100,
+  "touch_cap": 3,
+  "tracker_sheet_id": "YOUR_GOOGLE_SHEET_ID",
+  "tracker_tabs": ["Prospects"],
+  "trackers": [
+    { "sheet_id": "YOUR_GOOGLE_SHEET_ID", "tabs": ["Prospects"] }
+  ],
+  "bump_subject": "quick follow-up",
+  "bump_body": "Just following up on my last note. Still interested, or should I close this out?",
+  "bump_sources": [
+    ["wave1-queue.json", "w1"],
+    ["wave2-queue.json", "w2"]
+  ],
+  "stage_queues": [
+    ["bump-day1-queue.json", "D1"],
+    ["bump-day2-queue.json", "D2"]
+  ],
+  "skip_addresses": []
+}

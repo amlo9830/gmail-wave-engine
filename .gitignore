@@ -1,0 +1,12 @@
+# Never commit: credentials and tokens
+secrets/
+config.json
+
+# Never commit: real prospect data, logs, suppression lists
+*-queue.json
+!example-queue.json
+*-preview.txt
+send-log.txt
+do-not-outbound.txt
+
+node_modules/
